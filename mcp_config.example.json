@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sculta-v046-studio": {
+      "command": "python",
+      "args": [
+        "sculta_bridge.py",
+        "--mcp-stdio"
+      ]
+    }
+  }
+}
