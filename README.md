@@ -61,7 +61,7 @@ Convert 2D silhouettes (`PNG`, `JPG`, `SVG`) or parametric architectural presets
 
 ### 1. Clone or Extract the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/Sculta-Neon-2D-to-3D-Vector-Studio.git
+git clone https://github.com/Roryrockinland/Sculta-Neon-2D-to-3D-Vector-Studio.git
 cd Sculta-Neon-2D-to-3D-Vector-Studio
 ```
 
